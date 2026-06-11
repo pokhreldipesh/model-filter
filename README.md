@@ -10,7 +10,7 @@ A composable query filter system for Laravel Eloquent models. Define filters and
 ## Installation
 
 ```bash
-composer require dipeshpokhrel/model-filter
+composer require pokhreldipesh/model-filter
 ```
 
 The service provider is auto-discovered. To publish the config:
